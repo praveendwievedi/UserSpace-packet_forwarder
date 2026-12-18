@@ -3,4 +3,5 @@ test_forwarder
 bench
 *.o
 .vscode/
-STUDY_PLAN.md
+docs/STUDY_PLAN.md
+docs/DESIGN_DOCS.md
