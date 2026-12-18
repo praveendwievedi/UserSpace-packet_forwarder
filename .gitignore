@@ -4,4 +4,3 @@ bench
 *.o
 .vscode/
 STUDY_PLAN.md
-tests/
