@@ -2,7 +2,7 @@
 
 A software router in C++17: receives Ethernet frames on N ports, makes IPv4 forwarding decisions in userspace, and transmits them out the right port. Built as a learning vehicle for the data-plane of a router (parse → validate → lookup → rewrite → resolve → transmit).
 
-## Status (Day 1 prototype)
+## Status (Prototype)
 
 | Capability | State |
 |---|---|
